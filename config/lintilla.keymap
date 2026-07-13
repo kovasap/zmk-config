@@ -328,13 +328,16 @@ combos {
     // Various convienience keys that are nice to have on the left hand when using the mouse with the right
     // Should be awkward enough to press that they never accidentally get hit
 
+    COMBO(&lgui_mo, 26 36)
     COMBO(&lht_to MIRRORED MIRRORED, 2 14)
     COMBO(&kp LALT, 2 3)
     COMBO(&lht_to MSYMB MSYMB, 0 4)
+    COMBO(&lht_to MIRRORED, 0 2)
 
     // Experimental same finger combos, left hand
 
-    COMBO(&kp HASH, 7 19)
+    COMBO(&mo MIRRORED, 7 19)
+    COMBO(&mo MIRRORED, 3 15)
     COMBO(&kp SEMI, 19 30)
 
     // Experimental same finger combos, right hand
@@ -366,7 +369,7 @@ keymap {
         display-name = "Colemak DH";
         bindings = <
 //         ┏━━━━━━━┓                                                                           ┏━━━━━━━┓
-           &lgui_tog_mo 0 0                                                                &lht_to CONFIG CONFIG
+           &lgui_mo                                                                      &lht_to CONFIG CONFIG
 // ┏━━━━━━━╋━━━━━━━╋━━━━━━━┳━━━━━━━┳━━━━━━━┳━━━━━━━┓           ┏━━━━━━━┳━━━━━━━┳━━━━━━━┳━━━━━━━╋━━━━━━━╋━━━━━━━┓
     &kp ESC  &kp Q   &kp W   &kp F   &kp P   &kp B               &kp J   &kp L   &kp U   &kp Y   &mue   &kp SQT
 // ┣━━━━━━━╋━━━━━━━╋━━━━━━━╋━━━━━━━╋━━━━━━━╋━━━━━━━┫           ┣━━━━━━━╋━━━━━━━╋━━━━━━━╋━━━━━━━╋━━━━━━━╋━━━━━━━┫
@@ -391,7 +394,7 @@ keymap {
 // ┗━━━━━━━╋━━━━━━━╋━━━━━━━╋━━━━━━━╋━━━━━━━╋━━━━━━━┫           ┣━━━━━━━╋━━━━━━━╋━━━━━━━╋━━━━━━━╋━━━━━━━╋━━━━━━━┛
         &msb_nav &mdc_msym &mcs_msym &kp H   &kp K               &kp V   &kp T   &kp C   &kp X   &kp Z
 //         ┗━━┳━━━━┻━━━━━━━┻┳━━━━━━┻━━━━━━┳┻━━━━━━━┻━━━━┓  ┏━━━┻━━━━━━━┻━━━┳━━━┻━━━━━━━┻━┳━━━━━┻━━━━━━━┛
-          &lht_bal SYMBOL GRAVE  &kp LCTRL     &kp SPACE       &kp MINUS       &kp LSHFT     &msp_sym
+          &lht_bal MSYMB GRAVE  &kp LCTRL     &kp SPACE       &kp MINUS       &kp LSHFT     &msp_sym
 //            ┗━━━━━━━━━━━━━┻━━━━━━━━━━━━━┻━━━━━━━━━━━━━┛  ┗━━━━━━━━━━━━━━━┻━━━━━━━━━━━━━┻━━━━━━━━━━━━━┛
         >;
     };
