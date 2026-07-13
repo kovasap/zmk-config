@@ -322,6 +322,7 @@ combos {
 
     COMBO(&kp SPACE, 5 7)
     COMBO(&kp TAB, 6 7)
+    COMBO(&lgui_mo, 18 7)
     COMBO(&kp LS(TAB), 6 19)
     COMBO(&kp BSPC, 18 19)
     COMBO(&kp DEL, 18 30)
