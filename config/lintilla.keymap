@@ -332,7 +332,7 @@ combos {
     COMBO(&lht_to MIRRORED MIRRORED, 2 14)
     COMBO(&kp LALT, 2 3)
     COMBO(&lht_to MSYMB MSYMB, 0 4)
-    COMBO(&lht_to MIRRORED, 0 2)
+    COMBO(&lht_to MIRRORED MIRRORED, 0 2)
 
     // Experimental same finger combos, left hand
 
