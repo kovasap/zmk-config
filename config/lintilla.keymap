@@ -328,17 +328,18 @@ combos {
     // Various convienience keys that are nice to have on the left hand when using the mouse with the right
     // Should be awkward enough to press that they never accidentally get hit
 
-    COMBO(&lgui_mo, 26 36)
     COMBO(&lht_to MIRRORED MIRRORED, 2 14)
     COMBO(&kp LALT, 2 3)
-    COMBO(&lht_to MSYMB MSYMB, 0 4)
+    COMBO(&kp HASH, 0 4)
     COMBO(&lht_to MIRRORED MIRRORED, 0 2)
 
     // Experimental same finger combos, left hand
 
-    COMBO(&mo MIRRORED, 7 19)
     COMBO(&mo MIRRORED, 3 15)
+    COMBO(&mo MIRRORED, 15 26)
+    COMBO(&mo MIRRORED, 7 19)
     COMBO(&kp SEMI, 19 30)
+    COMBO(&mo MIRRORED, 37 38)
 
     // Experimental same finger combos, right hand
 
@@ -580,4 +581,4 @@ keymap {
 };
 };
 
-// vim: expandtab softtabstop=4 shiftwidth=4 filetype=dts
+

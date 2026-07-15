@@ -68,25 +68,25 @@ text.footer {
 }
 
 /* styling for combo tap, and key non-tap label text */
-text.combo, text.hold, text.shifted, text.left, text.right, text.tl, text.tr, text.bl, text.br {
+text.combo, text.hold, text.shifted, text.left, text.right {
     font-size: 11px;
 }
 
-text.hold, text.bl, text.br {
+text.hold {
     text-anchor: middle;
     dominant-baseline: auto;
 }
 
-text.shifted, text.tl, text.tr {
+text.shifted {
     text-anchor: middle;
     dominant-baseline: hanging;
 }
 
-text.left, text.tl, text.bl {
+text.left {
     text-anchor: start;
 }
 
-text.right, text.tr, text.br {
+text.right {
     text-anchor: end;
 }
 
@@ -357,12 +357,6 @@ path.combo {
 <text x="289" y="172" class="combo tap">RET</text>
 </g>
 <g class="combo combopos-10">
-<path d="M214,232 l-90,-4" class="combo"/>
-<path d="M214,232 l90,4" class="combo"/>
-<rect rx="6" ry="6" x="200" y="219" width="28" height="26" class="combo"/>
-<text x="214" y="232" class="combo tap"><tspan style="font-size: 88%">&amp;lgui_mo</tspan></text>
-</g>
-<g class="combo combopos-11">
 <rect rx="6" ry="6" x="25" y="174" width="28" height="26" class="combo"/>
 <text x="39" y="187" class="combo tap">
 <tspan x="39" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="39" dy="1.2em" style="font-size: 88%">…</tspan>
@@ -370,37 +364,40 @@ path.combo {
 <a href="#Mirrored-Colemak-DH">
 <text x="39" y="198" class="combo hold layer-activator"><tspan style="font-size: 64%">Mirrored C…</tspan></text>
 </a></g>
-<g class="combo combopos-12">
+<g class="combo combopos-11">
 <rect rx="6" ry="6" x="43" y="125" width="28" height="26" class="combo"/>
 <text x="57" y="138" class="combo tap">LALT</text>
 </g>
-<g class="combo combopos-13">
+<g class="combo combopos-12">
 <rect rx="6" ry="6" x="89" y="37" width="28" height="26" class="combo"/>
-<a href="#Mirrored-Symbols">
-<text x="103" y="50" class="combo tap layer-activator">
-<tspan x="103" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="103" dy="1.2em" style="font-size: 88%">Symbols</tspan>
-</text>
-</a><a href="#Mirrored-Symbols">
-<text x="103" y="61" class="combo hold layer-activator"><tspan style="font-size: 64%">Mirrored S…</tspan></text>
-</a></g>
-<g class="combo combopos-14">
+<text x="103" y="50" class="combo tap">#</text>
+</g>
+<g class="combo combopos-13">
 <path d="M51,97 l13,-44" class="combo"/>
 <path d="M51,97 l-13,44" class="combo"/>
 <rect rx="6" ry="6" x="37" y="84" width="28" height="26" class="combo"/>
 <text x="51" y="97" class="combo tap">
-<tspan x="51" dy="-0.6em">&amp;lht_to</tspan><tspan x="51" dy="1.2em">1</tspan>
+<tspan x="51" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="51" dy="1.2em" style="font-size: 88%">…</tspan>
 </text>
-</g>
-<g class="combo combopos-15">
-<rect rx="6" ry="6" x="303" y="80" width="28" height="26" class="combo"/>
-<text x="317" y="93" class="combo tap">
-<tspan x="317" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="317" dy="1.2em" style="font-size: 88%">…</tspan>
-</text>
-</g>
-<g class="combo combopos-16">
+<a href="#Mirrored-Colemak-DH">
+<text x="51" y="108" class="combo hold layer-activator"><tspan style="font-size: 64%">Mirrored C…</tspan></text>
+</a></g>
+<g class="combo combopos-14">
 <rect rx="6" ry="6" x="73" y="132" width="28" height="26" class="combo"/>
 <text x="87" y="145" class="combo tap">
 <tspan x="87" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="87" dy="1.2em" style="font-size: 88%">…</tspan>
+</text>
+</g>
+<g class="combo combopos-15">
+<rect rx="6" ry="6" x="85" y="186" width="28" height="26" class="combo"/>
+<text x="99" y="199" class="combo tap">
+<tspan x="99" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="99" dy="1.2em" style="font-size: 88%">…</tspan>
+</text>
+</g>
+<g class="combo combopos-16">
+<rect rx="6" ry="6" x="303" y="80" width="28" height="26" class="combo"/>
+<text x="317" y="93" class="combo tap">
+<tspan x="317" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="317" dy="1.2em" style="font-size: 88%">…</tspan>
 </text>
 </g>
 <g class="combo combopos-17">
@@ -408,54 +405,60 @@ path.combo {
 <text x="317" y="149" class="combo tap">;</text>
 </g>
 <g class="combo combopos-18">
+<rect rx="6" ry="6" x="391" y="267" width="28" height="26" class="combo"/>
+<text x="405" y="280" class="combo tap">
+<tspan x="405" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="405" dy="1.2em" style="font-size: 88%">…</tspan>
+</text>
+</g>
+<g class="combo combopos-19">
 <rect rx="6" ry="6" x="637" y="80" width="28" height="26" class="combo"/>
 <text x="651" y="93" class="combo tap">&lt;</text>
 </g>
-<g class="combo combopos-19">
+<g class="combo combopos-20">
 <rect rx="6" ry="6" x="637" y="136" width="28" height="26" class="combo"/>
 <text x="651" y="149" class="combo tap">&gt;</text>
 </g>
-<g class="combo combopos-20">
+<g class="combo combopos-21">
 <rect rx="6" ry="6" x="693" y="71" width="28" height="26" class="combo"/>
 <text x="707" y="84" class="combo tap">(</text>
 </g>
-<g class="combo combopos-21">
+<g class="combo combopos-22">
 <rect rx="6" ry="6" x="693" y="127" width="28" height="26" class="combo"/>
 <text x="707" y="140" class="combo tap">[</text>
 </g>
-<g class="combo combopos-22">
+<g class="combo combopos-23">
 <rect rx="6" ry="6" x="752" y="44" width="28" height="26" class="combo"/>
 <text x="766" y="57" class="combo tap">)</text>
 </g>
-<g class="combo combopos-23">
+<g class="combo combopos-24">
 <rect rx="6" ry="6" x="750" y="100" width="28" height="26" class="combo"/>
 <text x="764" y="113" class="combo tap">]</text>
 </g>
-<g class="combo combopos-24">
+<g class="combo combopos-25">
 <rect rx="6" ry="6" x="812" y="81" width="28" height="26" class="combo"/>
 <text x="826" y="94" class="combo tap">{</text>
 </g>
-<g class="combo combopos-25">
+<g class="combo combopos-26">
 <rect rx="6" ry="6" x="805" y="136" width="28" height="26" class="combo"/>
 <text x="819" y="149" class="combo tap">}</text>
 </g>
-<g class="combo combopos-26">
+<g class="combo combopos-27">
 <rect rx="6" ry="6" x="866" y="132" width="28" height="26" class="combo"/>
 <text x="880" y="145" class="combo tap">!</text>
 </g>
-<g class="combo combopos-27">
+<g class="combo combopos-28">
 <rect rx="6" ry="6" x="854" y="186" width="28" height="26" class="combo"/>
 <text x="868" y="199" class="combo tap">?</text>
 </g>
-<g class="combo combopos-28">
+<g class="combo combopos-29">
 <rect rx="6" ry="6" x="896" y="125" width="28" height="26" class="combo"/>
 <text x="910" y="138" class="combo tap">Sft+&#x27;</text>
 </g>
-<g class="combo combopos-29">
+<g class="combo combopos-30">
 <rect rx="6" ry="6" x="914" y="174" width="28" height="26" class="combo"/>
 <text x="928" y="187" class="combo tap">;</text>
 </g>
-<g class="combo combopos-30">
+<g class="combo combopos-31">
 <rect rx="6" ry="6" x="884" y="180" width="28" height="26" class="combo"/>
 <text x="898" y="193" class="combo tap">:</text>
 </g>
@@ -468,7 +471,7 @@ path.combo {
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <a href="#Colemak-DH">
 <text x="0" y="0" class="key tap layer-activator">
-<tspan x="0" dy="-0.9em">Colemak</tspan><tspan x="0" dy="1.2em">DH</tspan>
+<tspan x="0" dy="-1.2em">Colemak</tspan><tspan x="0" dy="1.2em">DH</tspan>
 </text>
 </a><text x="0" y="24" class="key hold">toggle</text>
 </g>
@@ -476,7 +479,7 @@ path.combo {
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <a href="#Colemak-DH">
 <text x="0" y="0" class="key tap layer-activator">
-<tspan x="0" dy="-0.9em">Colemak</tspan><tspan x="0" dy="1.2em">DH</tspan>
+<tspan x="0" dy="-1.2em">Colemak</tspan><tspan x="0" dy="1.2em">DH</tspan>
 </text>
 </a><text x="0" y="24" class="key hold">toggle</text>
 </g>
@@ -699,12 +702,6 @@ path.combo {
 <text x="289" y="172" class="combo tap">RET</text>
 </g>
 <g class="combo combopos-10">
-<path d="M214,232 l-90,-4" class="combo"/>
-<path d="M214,232 l90,4" class="combo"/>
-<rect rx="6" ry="6" x="200" y="219" width="28" height="26" class="combo"/>
-<text x="214" y="232" class="combo tap"><tspan style="font-size: 88%">&amp;lgui_mo</tspan></text>
-</g>
-<g class="combo combopos-11">
 <rect rx="6" ry="6" x="25" y="174" width="28" height="26" class="combo"/>
 <text x="39" y="187" class="combo tap">
 <tspan x="39" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="39" dy="1.2em" style="font-size: 88%">…</tspan>
@@ -712,37 +709,40 @@ path.combo {
 <a href="#Mirrored-Colemak-DH">
 <text x="39" y="198" class="combo hold layer-activator"><tspan style="font-size: 64%">Mirrored C…</tspan></text>
 </a></g>
-<g class="combo combopos-12">
+<g class="combo combopos-11">
 <rect rx="6" ry="6" x="43" y="125" width="28" height="26" class="combo"/>
 <text x="57" y="138" class="combo tap">LALT</text>
 </g>
-<g class="combo combopos-13">
+<g class="combo combopos-12">
 <rect rx="6" ry="6" x="89" y="37" width="28" height="26" class="combo"/>
-<a href="#Mirrored-Symbols">
-<text x="103" y="50" class="combo tap layer-activator">
-<tspan x="103" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="103" dy="1.2em" style="font-size: 88%">Symbols</tspan>
-</text>
-</a><a href="#Mirrored-Symbols">
-<text x="103" y="61" class="combo hold layer-activator"><tspan style="font-size: 64%">Mirrored S…</tspan></text>
-</a></g>
-<g class="combo combopos-14">
+<text x="103" y="50" class="combo tap">#</text>
+</g>
+<g class="combo combopos-13">
 <path d="M51,97 l13,-44" class="combo"/>
 <path d="M51,97 l-13,44" class="combo"/>
 <rect rx="6" ry="6" x="37" y="84" width="28" height="26" class="combo"/>
 <text x="51" y="97" class="combo tap">
-<tspan x="51" dy="-0.6em">&amp;lht_to</tspan><tspan x="51" dy="1.2em">1</tspan>
+<tspan x="51" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="51" dy="1.2em" style="font-size: 88%">…</tspan>
 </text>
-</g>
-<g class="combo combopos-15">
-<rect rx="6" ry="6" x="303" y="80" width="28" height="26" class="combo"/>
-<text x="317" y="93" class="combo tap">
-<tspan x="317" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="317" dy="1.2em" style="font-size: 88%">…</tspan>
-</text>
-</g>
-<g class="combo combopos-16">
+<a href="#Mirrored-Colemak-DH">
+<text x="51" y="108" class="combo hold layer-activator"><tspan style="font-size: 64%">Mirrored C…</tspan></text>
+</a></g>
+<g class="combo combopos-14">
 <rect rx="6" ry="6" x="73" y="132" width="28" height="26" class="combo"/>
 <text x="87" y="145" class="combo tap">
 <tspan x="87" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="87" dy="1.2em" style="font-size: 88%">…</tspan>
+</text>
+</g>
+<g class="combo combopos-15">
+<rect rx="6" ry="6" x="85" y="186" width="28" height="26" class="combo"/>
+<text x="99" y="199" class="combo tap">
+<tspan x="99" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="99" dy="1.2em" style="font-size: 88%">…</tspan>
+</text>
+</g>
+<g class="combo combopos-16">
+<rect rx="6" ry="6" x="303" y="80" width="28" height="26" class="combo"/>
+<text x="317" y="93" class="combo tap">
+<tspan x="317" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="317" dy="1.2em" style="font-size: 88%">…</tspan>
 </text>
 </g>
 <g class="combo combopos-17">
@@ -750,54 +750,60 @@ path.combo {
 <text x="317" y="149" class="combo tap">;</text>
 </g>
 <g class="combo combopos-18">
+<rect rx="6" ry="6" x="391" y="267" width="28" height="26" class="combo"/>
+<text x="405" y="280" class="combo tap">
+<tspan x="405" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="405" dy="1.2em" style="font-size: 88%">…</tspan>
+</text>
+</g>
+<g class="combo combopos-19">
 <rect rx="6" ry="6" x="637" y="80" width="28" height="26" class="combo"/>
 <text x="651" y="93" class="combo tap">&lt;</text>
 </g>
-<g class="combo combopos-19">
+<g class="combo combopos-20">
 <rect rx="6" ry="6" x="637" y="136" width="28" height="26" class="combo"/>
 <text x="651" y="149" class="combo tap">&gt;</text>
 </g>
-<g class="combo combopos-20">
+<g class="combo combopos-21">
 <rect rx="6" ry="6" x="693" y="71" width="28" height="26" class="combo"/>
 <text x="707" y="84" class="combo tap">(</text>
 </g>
-<g class="combo combopos-21">
+<g class="combo combopos-22">
 <rect rx="6" ry="6" x="693" y="127" width="28" height="26" class="combo"/>
 <text x="707" y="140" class="combo tap">[</text>
 </g>
-<g class="combo combopos-22">
+<g class="combo combopos-23">
 <rect rx="6" ry="6" x="752" y="44" width="28" height="26" class="combo"/>
 <text x="766" y="57" class="combo tap">)</text>
 </g>
-<g class="combo combopos-23">
+<g class="combo combopos-24">
 <rect rx="6" ry="6" x="750" y="100" width="28" height="26" class="combo"/>
 <text x="764" y="113" class="combo tap">]</text>
 </g>
-<g class="combo combopos-24">
+<g class="combo combopos-25">
 <rect rx="6" ry="6" x="812" y="81" width="28" height="26" class="combo"/>
 <text x="826" y="94" class="combo tap">{</text>
 </g>
-<g class="combo combopos-25">
+<g class="combo combopos-26">
 <rect rx="6" ry="6" x="805" y="136" width="28" height="26" class="combo"/>
 <text x="819" y="149" class="combo tap">}</text>
 </g>
-<g class="combo combopos-26">
+<g class="combo combopos-27">
 <rect rx="6" ry="6" x="866" y="132" width="28" height="26" class="combo"/>
 <text x="880" y="145" class="combo tap">!</text>
 </g>
-<g class="combo combopos-27">
+<g class="combo combopos-28">
 <rect rx="6" ry="6" x="854" y="186" width="28" height="26" class="combo"/>
 <text x="868" y="199" class="combo tap">?</text>
 </g>
-<g class="combo combopos-28">
+<g class="combo combopos-29">
 <rect rx="6" ry="6" x="896" y="125" width="28" height="26" class="combo"/>
 <text x="910" y="138" class="combo tap">Sft+&#x27;</text>
 </g>
-<g class="combo combopos-29">
+<g class="combo combopos-30">
 <rect rx="6" ry="6" x="914" y="174" width="28" height="26" class="combo"/>
 <text x="928" y="187" class="combo tap">;</text>
 </g>
-<g class="combo combopos-30">
+<g class="combo combopos-31">
 <rect rx="6" ry="6" x="884" y="180" width="28" height="26" class="combo"/>
 <text x="898" y="193" class="combo tap">:</text>
 </g>
@@ -810,7 +816,7 @@ path.combo {
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <a href="#Colemak-DH">
 <text x="0" y="0" class="key tap layer-activator">
-<tspan x="0" dy="-0.9em">Colemak</tspan><tspan x="0" dy="1.2em">DH</tspan>
+<tspan x="0" dy="-1.2em">Colemak</tspan><tspan x="0" dy="1.2em">DH</tspan>
 </text>
 </a><text x="0" y="24" class="key hold">toggle</text>
 </g>
@@ -818,7 +824,7 @@ path.combo {
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <a href="#Colemak-DH">
 <text x="0" y="0" class="key tap layer-activator">
-<tspan x="0" dy="-0.9em">Colemak</tspan><tspan x="0" dy="1.2em">DH</tspan>
+<tspan x="0" dy="-1.2em">Colemak</tspan><tspan x="0" dy="1.2em">DH</tspan>
 </text>
 </a><text x="0" y="24" class="key hold">toggle</text>
 </g>
@@ -1039,12 +1045,6 @@ path.combo {
 <text x="289" y="172" class="combo tap">RET</text>
 </g>
 <g class="combo combopos-10">
-<path d="M214,232 l-90,-4" class="combo"/>
-<path d="M214,232 l90,4" class="combo"/>
-<rect rx="6" ry="6" x="200" y="219" width="28" height="26" class="combo"/>
-<text x="214" y="232" class="combo tap"><tspan style="font-size: 88%">&amp;lgui_mo</tspan></text>
-</g>
-<g class="combo combopos-11">
 <rect rx="6" ry="6" x="25" y="174" width="28" height="26" class="combo"/>
 <text x="39" y="187" class="combo tap">
 <tspan x="39" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="39" dy="1.2em" style="font-size: 88%">…</tspan>
@@ -1052,37 +1052,40 @@ path.combo {
 <a href="#Mirrored-Colemak-DH">
 <text x="39" y="198" class="combo hold layer-activator"><tspan style="font-size: 64%">Mirrored C…</tspan></text>
 </a></g>
-<g class="combo combopos-12">
+<g class="combo combopos-11">
 <rect rx="6" ry="6" x="43" y="125" width="28" height="26" class="combo"/>
 <text x="57" y="138" class="combo tap">LALT</text>
 </g>
-<g class="combo combopos-13">
+<g class="combo combopos-12">
 <rect rx="6" ry="6" x="89" y="37" width="28" height="26" class="combo"/>
-<a href="#Mirrored-Symbols">
-<text x="103" y="50" class="combo tap layer-activator">
-<tspan x="103" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="103" dy="1.2em" style="font-size: 88%">Symbols</tspan>
-</text>
-</a><a href="#Mirrored-Symbols">
-<text x="103" y="61" class="combo hold layer-activator"><tspan style="font-size: 64%">Mirrored S…</tspan></text>
-</a></g>
-<g class="combo combopos-14">
+<text x="103" y="50" class="combo tap">#</text>
+</g>
+<g class="combo combopos-13">
 <path d="M51,97 l13,-44" class="combo"/>
 <path d="M51,97 l-13,44" class="combo"/>
 <rect rx="6" ry="6" x="37" y="84" width="28" height="26" class="combo"/>
 <text x="51" y="97" class="combo tap">
-<tspan x="51" dy="-0.6em">&amp;lht_to</tspan><tspan x="51" dy="1.2em">1</tspan>
+<tspan x="51" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="51" dy="1.2em" style="font-size: 88%">…</tspan>
 </text>
-</g>
-<g class="combo combopos-15">
-<rect rx="6" ry="6" x="303" y="80" width="28" height="26" class="combo"/>
-<text x="317" y="93" class="combo tap">
-<tspan x="317" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="317" dy="1.2em" style="font-size: 88%">…</tspan>
-</text>
-</g>
-<g class="combo combopos-16">
+<a href="#Mirrored-Colemak-DH">
+<text x="51" y="108" class="combo hold layer-activator"><tspan style="font-size: 64%">Mirrored C…</tspan></text>
+</a></g>
+<g class="combo combopos-14">
 <rect rx="6" ry="6" x="73" y="132" width="28" height="26" class="combo"/>
 <text x="87" y="145" class="combo tap">
 <tspan x="87" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="87" dy="1.2em" style="font-size: 88%">…</tspan>
+</text>
+</g>
+<g class="combo combopos-15">
+<rect rx="6" ry="6" x="85" y="186" width="28" height="26" class="combo"/>
+<text x="99" y="199" class="combo tap">
+<tspan x="99" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="99" dy="1.2em" style="font-size: 88%">…</tspan>
+</text>
+</g>
+<g class="combo combopos-16">
+<rect rx="6" ry="6" x="303" y="80" width="28" height="26" class="combo"/>
+<text x="317" y="93" class="combo tap">
+<tspan x="317" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="317" dy="1.2em" style="font-size: 88%">…</tspan>
 </text>
 </g>
 <g class="combo combopos-17">
@@ -1090,54 +1093,60 @@ path.combo {
 <text x="317" y="149" class="combo tap">;</text>
 </g>
 <g class="combo combopos-18">
+<rect rx="6" ry="6" x="391" y="267" width="28" height="26" class="combo"/>
+<text x="405" y="280" class="combo tap">
+<tspan x="405" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="405" dy="1.2em" style="font-size: 88%">…</tspan>
+</text>
+</g>
+<g class="combo combopos-19">
 <rect rx="6" ry="6" x="637" y="80" width="28" height="26" class="combo"/>
 <text x="651" y="93" class="combo tap">&lt;</text>
 </g>
-<g class="combo combopos-19">
+<g class="combo combopos-20">
 <rect rx="6" ry="6" x="637" y="136" width="28" height="26" class="combo"/>
 <text x="651" y="149" class="combo tap">&gt;</text>
 </g>
-<g class="combo combopos-20">
+<g class="combo combopos-21">
 <rect rx="6" ry="6" x="693" y="71" width="28" height="26" class="combo"/>
 <text x="707" y="84" class="combo tap">(</text>
 </g>
-<g class="combo combopos-21">
+<g class="combo combopos-22">
 <rect rx="6" ry="6" x="693" y="127" width="28" height="26" class="combo"/>
 <text x="707" y="140" class="combo tap">[</text>
 </g>
-<g class="combo combopos-22">
+<g class="combo combopos-23">
 <rect rx="6" ry="6" x="752" y="44" width="28" height="26" class="combo"/>
 <text x="766" y="57" class="combo tap">)</text>
 </g>
-<g class="combo combopos-23">
+<g class="combo combopos-24">
 <rect rx="6" ry="6" x="750" y="100" width="28" height="26" class="combo"/>
 <text x="764" y="113" class="combo tap">]</text>
 </g>
-<g class="combo combopos-24">
+<g class="combo combopos-25">
 <rect rx="6" ry="6" x="812" y="81" width="28" height="26" class="combo"/>
 <text x="826" y="94" class="combo tap">{</text>
 </g>
-<g class="combo combopos-25">
+<g class="combo combopos-26">
 <rect rx="6" ry="6" x="805" y="136" width="28" height="26" class="combo"/>
 <text x="819" y="149" class="combo tap">}</text>
 </g>
-<g class="combo combopos-26">
+<g class="combo combopos-27">
 <rect rx="6" ry="6" x="866" y="132" width="28" height="26" class="combo"/>
 <text x="880" y="145" class="combo tap">!</text>
 </g>
-<g class="combo combopos-27">
+<g class="combo combopos-28">
 <rect rx="6" ry="6" x="854" y="186" width="28" height="26" class="combo"/>
 <text x="868" y="199" class="combo tap">?</text>
 </g>
-<g class="combo combopos-28">
+<g class="combo combopos-29">
 <rect rx="6" ry="6" x="896" y="125" width="28" height="26" class="combo"/>
 <text x="910" y="138" class="combo tap">Sft+&#x27;</text>
 </g>
-<g class="combo combopos-29">
+<g class="combo combopos-30">
 <rect rx="6" ry="6" x="914" y="174" width="28" height="26" class="combo"/>
 <text x="928" y="187" class="combo tap">;</text>
 </g>
-<g class="combo combopos-30">
+<g class="combo combopos-31">
 <rect rx="6" ry="6" x="884" y="180" width="28" height="26" class="combo"/>
 <text x="898" y="193" class="combo tap">:</text>
 </g>
@@ -1150,7 +1159,7 @@ path.combo {
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <a href="#Colemak-DH">
 <text x="0" y="0" class="key tap layer-activator">
-<tspan x="0" dy="-0.9em">Colemak</tspan><tspan x="0" dy="1.2em">DH</tspan>
+<tspan x="0" dy="-1.2em">Colemak</tspan><tspan x="0" dy="1.2em">DH</tspan>
 </text>
 </a><text x="0" y="24" class="key hold">toggle</text>
 </g>
@@ -1158,7 +1167,7 @@ path.combo {
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <a href="#Colemak-DH">
 <text x="0" y="0" class="key tap layer-activator">
-<tspan x="0" dy="-0.9em">Colemak</tspan><tspan x="0" dy="1.2em">DH</tspan>
+<tspan x="0" dy="-1.2em">Colemak</tspan><tspan x="0" dy="1.2em">DH</tspan>
 </text>
 </a><text x="0" y="24" class="key hold">toggle</text>
 </g>
@@ -1370,12 +1379,6 @@ path.combo {
 <text x="289" y="172" class="combo tap">RET</text>
 </g>
 <g class="combo combopos-10">
-<path d="M214,232 l-90,-4" class="combo"/>
-<path d="M214,232 l90,4" class="combo"/>
-<rect rx="6" ry="6" x="200" y="219" width="28" height="26" class="combo"/>
-<text x="214" y="232" class="combo tap"><tspan style="font-size: 88%">&amp;lgui_mo</tspan></text>
-</g>
-<g class="combo combopos-11">
 <rect rx="6" ry="6" x="25" y="174" width="28" height="26" class="combo"/>
 <text x="39" y="187" class="combo tap">
 <tspan x="39" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="39" dy="1.2em" style="font-size: 88%">…</tspan>
@@ -1383,37 +1386,40 @@ path.combo {
 <a href="#Mirrored-Colemak-DH">
 <text x="39" y="198" class="combo hold layer-activator"><tspan style="font-size: 64%">Mirrored C…</tspan></text>
 </a></g>
-<g class="combo combopos-12">
+<g class="combo combopos-11">
 <rect rx="6" ry="6" x="43" y="125" width="28" height="26" class="combo"/>
 <text x="57" y="138" class="combo tap">LALT</text>
 </g>
-<g class="combo combopos-13">
+<g class="combo combopos-12">
 <rect rx="6" ry="6" x="89" y="37" width="28" height="26" class="combo"/>
-<a href="#Mirrored-Symbols">
-<text x="103" y="50" class="combo tap layer-activator">
-<tspan x="103" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="103" dy="1.2em" style="font-size: 88%">Symbols</tspan>
-</text>
-</a><a href="#Mirrored-Symbols">
-<text x="103" y="61" class="combo hold layer-activator"><tspan style="font-size: 64%">Mirrored S…</tspan></text>
-</a></g>
-<g class="combo combopos-14">
+<text x="103" y="50" class="combo tap">#</text>
+</g>
+<g class="combo combopos-13">
 <path d="M51,97 l13,-44" class="combo"/>
 <path d="M51,97 l-13,44" class="combo"/>
 <rect rx="6" ry="6" x="37" y="84" width="28" height="26" class="combo"/>
 <text x="51" y="97" class="combo tap">
-<tspan x="51" dy="-0.6em">&amp;lht_to</tspan><tspan x="51" dy="1.2em">1</tspan>
+<tspan x="51" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="51" dy="1.2em" style="font-size: 88%">…</tspan>
 </text>
-</g>
-<g class="combo combopos-15">
-<rect rx="6" ry="6" x="303" y="80" width="28" height="26" class="combo"/>
-<text x="317" y="93" class="combo tap">
-<tspan x="317" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="317" dy="1.2em" style="font-size: 88%">…</tspan>
-</text>
-</g>
-<g class="combo combopos-16">
+<a href="#Mirrored-Colemak-DH">
+<text x="51" y="108" class="combo hold layer-activator"><tspan style="font-size: 64%">Mirrored C…</tspan></text>
+</a></g>
+<g class="combo combopos-14">
 <rect rx="6" ry="6" x="73" y="132" width="28" height="26" class="combo"/>
 <text x="87" y="145" class="combo tap">
 <tspan x="87" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="87" dy="1.2em" style="font-size: 88%">…</tspan>
+</text>
+</g>
+<g class="combo combopos-15">
+<rect rx="6" ry="6" x="85" y="186" width="28" height="26" class="combo"/>
+<text x="99" y="199" class="combo tap">
+<tspan x="99" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="99" dy="1.2em" style="font-size: 88%">…</tspan>
+</text>
+</g>
+<g class="combo combopos-16">
+<rect rx="6" ry="6" x="303" y="80" width="28" height="26" class="combo"/>
+<text x="317" y="93" class="combo tap">
+<tspan x="317" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="317" dy="1.2em" style="font-size: 88%">…</tspan>
 </text>
 </g>
 <g class="combo combopos-17">
@@ -1421,54 +1427,60 @@ path.combo {
 <text x="317" y="149" class="combo tap">;</text>
 </g>
 <g class="combo combopos-18">
+<rect rx="6" ry="6" x="391" y="267" width="28" height="26" class="combo"/>
+<text x="405" y="280" class="combo tap">
+<tspan x="405" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="405" dy="1.2em" style="font-size: 88%">…</tspan>
+</text>
+</g>
+<g class="combo combopos-19">
 <rect rx="6" ry="6" x="637" y="80" width="28" height="26" class="combo"/>
 <text x="651" y="93" class="combo tap">&lt;</text>
 </g>
-<g class="combo combopos-19">
+<g class="combo combopos-20">
 <rect rx="6" ry="6" x="637" y="136" width="28" height="26" class="combo"/>
 <text x="651" y="149" class="combo tap">&gt;</text>
 </g>
-<g class="combo combopos-20">
+<g class="combo combopos-21">
 <rect rx="6" ry="6" x="693" y="71" width="28" height="26" class="combo"/>
 <text x="707" y="84" class="combo tap">(</text>
 </g>
-<g class="combo combopos-21">
+<g class="combo combopos-22">
 <rect rx="6" ry="6" x="693" y="127" width="28" height="26" class="combo"/>
 <text x="707" y="140" class="combo tap">[</text>
 </g>
-<g class="combo combopos-22">
+<g class="combo combopos-23">
 <rect rx="6" ry="6" x="752" y="44" width="28" height="26" class="combo"/>
 <text x="766" y="57" class="combo tap">)</text>
 </g>
-<g class="combo combopos-23">
+<g class="combo combopos-24">
 <rect rx="6" ry="6" x="750" y="100" width="28" height="26" class="combo"/>
 <text x="764" y="113" class="combo tap">]</text>
 </g>
-<g class="combo combopos-24">
+<g class="combo combopos-25">
 <rect rx="6" ry="6" x="812" y="81" width="28" height="26" class="combo"/>
 <text x="826" y="94" class="combo tap">{</text>
 </g>
-<g class="combo combopos-25">
+<g class="combo combopos-26">
 <rect rx="6" ry="6" x="805" y="136" width="28" height="26" class="combo"/>
 <text x="819" y="149" class="combo tap">}</text>
 </g>
-<g class="combo combopos-26">
+<g class="combo combopos-27">
 <rect rx="6" ry="6" x="866" y="132" width="28" height="26" class="combo"/>
 <text x="880" y="145" class="combo tap">!</text>
 </g>
-<g class="combo combopos-27">
+<g class="combo combopos-28">
 <rect rx="6" ry="6" x="854" y="186" width="28" height="26" class="combo"/>
 <text x="868" y="199" class="combo tap">?</text>
 </g>
-<g class="combo combopos-28">
+<g class="combo combopos-29">
 <rect rx="6" ry="6" x="896" y="125" width="28" height="26" class="combo"/>
 <text x="910" y="138" class="combo tap">Sft+&#x27;</text>
 </g>
-<g class="combo combopos-29">
+<g class="combo combopos-30">
 <rect rx="6" ry="6" x="914" y="174" width="28" height="26" class="combo"/>
 <text x="928" y="187" class="combo tap">;</text>
 </g>
-<g class="combo combopos-30">
+<g class="combo combopos-31">
 <rect rx="6" ry="6" x="884" y="180" width="28" height="26" class="combo"/>
 <text x="898" y="193" class="combo tap">:</text>
 </g>
@@ -1481,7 +1493,7 @@ path.combo {
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <a href="#Colemak-DH">
 <text x="0" y="0" class="key tap layer-activator">
-<tspan x="0" dy="-0.9em">Colemak</tspan><tspan x="0" dy="1.2em">DH</tspan>
+<tspan x="0" dy="-1.2em">Colemak</tspan><tspan x="0" dy="1.2em">DH</tspan>
 </text>
 </a><text x="0" y="24" class="key hold">toggle</text>
 </g>
@@ -1489,7 +1501,7 @@ path.combo {
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <a href="#Colemak-DH">
 <text x="0" y="0" class="key tap layer-activator">
-<tspan x="0" dy="-0.9em">Colemak</tspan><tspan x="0" dy="1.2em">DH</tspan>
+<tspan x="0" dy="-1.2em">Colemak</tspan><tspan x="0" dy="1.2em">DH</tspan>
 </text>
 </a><text x="0" y="24" class="key hold">toggle</text>
 </g>
@@ -1712,12 +1724,6 @@ path.combo {
 <text x="289" y="172" class="combo tap">RET</text>
 </g>
 <g class="combo combopos-10">
-<path d="M214,232 l-90,-4" class="combo"/>
-<path d="M214,232 l90,4" class="combo"/>
-<rect rx="6" ry="6" x="200" y="219" width="28" height="26" class="combo"/>
-<text x="214" y="232" class="combo tap"><tspan style="font-size: 88%">&amp;lgui_mo</tspan></text>
-</g>
-<g class="combo combopos-11">
 <rect rx="6" ry="6" x="25" y="174" width="28" height="26" class="combo"/>
 <text x="39" y="187" class="combo tap">
 <tspan x="39" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="39" dy="1.2em" style="font-size: 88%">…</tspan>
@@ -1725,37 +1731,40 @@ path.combo {
 <a href="#Mirrored-Colemak-DH">
 <text x="39" y="198" class="combo hold layer-activator"><tspan style="font-size: 64%">Mirrored C…</tspan></text>
 </a></g>
-<g class="combo combopos-12">
+<g class="combo combopos-11">
 <rect rx="6" ry="6" x="43" y="125" width="28" height="26" class="combo"/>
 <text x="57" y="138" class="combo tap">LALT</text>
 </g>
-<g class="combo combopos-13">
+<g class="combo combopos-12">
 <rect rx="6" ry="6" x="89" y="37" width="28" height="26" class="combo"/>
-<a href="#Mirrored-Symbols">
-<text x="103" y="50" class="combo tap layer-activator">
-<tspan x="103" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="103" dy="1.2em" style="font-size: 88%">Symbols</tspan>
-</text>
-</a><a href="#Mirrored-Symbols">
-<text x="103" y="61" class="combo hold layer-activator"><tspan style="font-size: 64%">Mirrored S…</tspan></text>
-</a></g>
-<g class="combo combopos-14">
+<text x="103" y="50" class="combo tap">#</text>
+</g>
+<g class="combo combopos-13">
 <path d="M51,97 l13,-44" class="combo"/>
 <path d="M51,97 l-13,44" class="combo"/>
 <rect rx="6" ry="6" x="37" y="84" width="28" height="26" class="combo"/>
 <text x="51" y="97" class="combo tap">
-<tspan x="51" dy="-0.6em">&amp;lht_to</tspan><tspan x="51" dy="1.2em">1</tspan>
+<tspan x="51" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="51" dy="1.2em" style="font-size: 88%">…</tspan>
 </text>
-</g>
-<g class="combo combopos-15">
-<rect rx="6" ry="6" x="303" y="80" width="28" height="26" class="combo"/>
-<text x="317" y="93" class="combo tap">
-<tspan x="317" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="317" dy="1.2em" style="font-size: 88%">…</tspan>
-</text>
-</g>
-<g class="combo combopos-16">
+<a href="#Mirrored-Colemak-DH">
+<text x="51" y="108" class="combo hold layer-activator"><tspan style="font-size: 64%">Mirrored C…</tspan></text>
+</a></g>
+<g class="combo combopos-14">
 <rect rx="6" ry="6" x="73" y="132" width="28" height="26" class="combo"/>
 <text x="87" y="145" class="combo tap">
 <tspan x="87" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="87" dy="1.2em" style="font-size: 88%">…</tspan>
+</text>
+</g>
+<g class="combo combopos-15">
+<rect rx="6" ry="6" x="85" y="186" width="28" height="26" class="combo"/>
+<text x="99" y="199" class="combo tap">
+<tspan x="99" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="99" dy="1.2em" style="font-size: 88%">…</tspan>
+</text>
+</g>
+<g class="combo combopos-16">
+<rect rx="6" ry="6" x="303" y="80" width="28" height="26" class="combo"/>
+<text x="317" y="93" class="combo tap">
+<tspan x="317" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="317" dy="1.2em" style="font-size: 88%">…</tspan>
 </text>
 </g>
 <g class="combo combopos-17">
@@ -1763,54 +1772,60 @@ path.combo {
 <text x="317" y="149" class="combo tap">;</text>
 </g>
 <g class="combo combopos-18">
+<rect rx="6" ry="6" x="391" y="267" width="28" height="26" class="combo"/>
+<text x="405" y="280" class="combo tap">
+<tspan x="405" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="405" dy="1.2em" style="font-size: 88%">…</tspan>
+</text>
+</g>
+<g class="combo combopos-19">
 <rect rx="6" ry="6" x="637" y="80" width="28" height="26" class="combo"/>
 <text x="651" y="93" class="combo tap">&lt;</text>
 </g>
-<g class="combo combopos-19">
+<g class="combo combopos-20">
 <rect rx="6" ry="6" x="637" y="136" width="28" height="26" class="combo"/>
 <text x="651" y="149" class="combo tap">&gt;</text>
 </g>
-<g class="combo combopos-20">
+<g class="combo combopos-21">
 <rect rx="6" ry="6" x="693" y="71" width="28" height="26" class="combo"/>
 <text x="707" y="84" class="combo tap">(</text>
 </g>
-<g class="combo combopos-21">
+<g class="combo combopos-22">
 <rect rx="6" ry="6" x="693" y="127" width="28" height="26" class="combo"/>
 <text x="707" y="140" class="combo tap">[</text>
 </g>
-<g class="combo combopos-22">
+<g class="combo combopos-23">
 <rect rx="6" ry="6" x="752" y="44" width="28" height="26" class="combo"/>
 <text x="766" y="57" class="combo tap">)</text>
 </g>
-<g class="combo combopos-23">
+<g class="combo combopos-24">
 <rect rx="6" ry="6" x="750" y="100" width="28" height="26" class="combo"/>
 <text x="764" y="113" class="combo tap">]</text>
 </g>
-<g class="combo combopos-24">
+<g class="combo combopos-25">
 <rect rx="6" ry="6" x="812" y="81" width="28" height="26" class="combo"/>
 <text x="826" y="94" class="combo tap">{</text>
 </g>
-<g class="combo combopos-25">
+<g class="combo combopos-26">
 <rect rx="6" ry="6" x="805" y="136" width="28" height="26" class="combo"/>
 <text x="819" y="149" class="combo tap">}</text>
 </g>
-<g class="combo combopos-26">
+<g class="combo combopos-27">
 <rect rx="6" ry="6" x="866" y="132" width="28" height="26" class="combo"/>
 <text x="880" y="145" class="combo tap">!</text>
 </g>
-<g class="combo combopos-27">
+<g class="combo combopos-28">
 <rect rx="6" ry="6" x="854" y="186" width="28" height="26" class="combo"/>
 <text x="868" y="199" class="combo tap">?</text>
 </g>
-<g class="combo combopos-28">
+<g class="combo combopos-29">
 <rect rx="6" ry="6" x="896" y="125" width="28" height="26" class="combo"/>
 <text x="910" y="138" class="combo tap">Sft+&#x27;</text>
 </g>
-<g class="combo combopos-29">
+<g class="combo combopos-30">
 <rect rx="6" ry="6" x="914" y="174" width="28" height="26" class="combo"/>
 <text x="928" y="187" class="combo tap">;</text>
 </g>
-<g class="combo combopos-30">
+<g class="combo combopos-31">
 <rect rx="6" ry="6" x="884" y="180" width="28" height="26" class="combo"/>
 <text x="898" y="193" class="combo tap">:</text>
 </g>
@@ -1823,7 +1838,7 @@ path.combo {
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <a href="#Colemak-DH">
 <text x="0" y="0" class="key tap layer-activator">
-<tspan x="0" dy="-0.9em">Colemak</tspan><tspan x="0" dy="1.2em">DH</tspan>
+<tspan x="0" dy="-1.2em">Colemak</tspan><tspan x="0" dy="1.2em">DH</tspan>
 </text>
 </a><text x="0" y="24" class="key hold">toggle</text>
 </g>
@@ -1831,7 +1846,7 @@ path.combo {
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key held"/>
 <a href="#Colemak-DH">
 <text x="0" y="0" class="key held tap layer-activator">
-<tspan x="0" dy="-0.9em">Colemak</tspan><tspan x="0" dy="1.2em">DH</tspan>
+<tspan x="0" dy="-1.2em">Colemak</tspan><tspan x="0" dy="1.2em">DH</tspan>
 </text>
 </a><text x="0" y="24" class="key held hold">toggle</text>
 </g>
@@ -1913,21 +1928,21 @@ path.combo {
 <g transform="translate(707, 112)" class="key keypos-21">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">
-<tspan x="0" dy="-0.9em">&amp;bt_sel</tspan><tspan x="0" dy="1.2em">1</tspan>
+<tspan x="0" dy="-1.2em">&amp;bt_sel</tspan><tspan x="0" dy="1.2em">1</tspan>
 </text>
 <text x="0" y="24" class="key hold"><tspan style="font-size: 78%">&amp;bt_clr 1</tspan></text>
 </g>
 <g transform="translate(765, 85) rotate(2.5)" class="key keypos-22">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">
-<tspan x="0" dy="-0.9em">&amp;bt_sel</tspan><tspan x="0" dy="1.2em">2</tspan>
+<tspan x="0" dy="-1.2em">&amp;bt_sel</tspan><tspan x="0" dy="1.2em">2</tspan>
 </text>
 <text x="0" y="24" class="key hold"><tspan style="font-size: 78%">&amp;bt_clr 2</tspan></text>
 </g>
 <g transform="translate(822, 122) rotate(7.5)" class="key keypos-23">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">
-<tspan x="0" dy="-0.9em">&amp;bt_sel</tspan><tspan x="0" dy="1.2em">3</tspan>
+<tspan x="0" dy="-1.2em">&amp;bt_sel</tspan><tspan x="0" dy="1.2em">3</tspan>
 </text>
 <text x="0" y="24" class="key hold"><tspan style="font-size: 78%">&amp;bt_clr 3</tspan></text>
 </g>
@@ -2047,12 +2062,6 @@ path.combo {
 <text x="289" y="172" class="combo tap">RET</text>
 </g>
 <g class="combo combopos-10">
-<path d="M214,232 l-90,-4" class="combo"/>
-<path d="M214,232 l90,4" class="combo"/>
-<rect rx="6" ry="6" x="200" y="219" width="28" height="26" class="combo"/>
-<text x="214" y="232" class="combo tap"><tspan style="font-size: 88%">&amp;lgui_mo</tspan></text>
-</g>
-<g class="combo combopos-11">
 <rect rx="6" ry="6" x="25" y="174" width="28" height="26" class="combo"/>
 <text x="39" y="187" class="combo tap">
 <tspan x="39" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="39" dy="1.2em" style="font-size: 88%">…</tspan>
@@ -2060,37 +2069,40 @@ path.combo {
 <a href="#Mirrored-Colemak-DH">
 <text x="39" y="198" class="combo hold layer-activator"><tspan style="font-size: 64%">Mirrored C…</tspan></text>
 </a></g>
-<g class="combo combopos-12">
+<g class="combo combopos-11">
 <rect rx="6" ry="6" x="43" y="125" width="28" height="26" class="combo"/>
 <text x="57" y="138" class="combo tap">LALT</text>
 </g>
-<g class="combo combopos-13">
+<g class="combo combopos-12">
 <rect rx="6" ry="6" x="89" y="37" width="28" height="26" class="combo"/>
-<a href="#Mirrored-Symbols">
-<text x="103" y="50" class="combo tap layer-activator">
-<tspan x="103" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="103" dy="1.2em" style="font-size: 88%">Symbols</tspan>
-</text>
-</a><a href="#Mirrored-Symbols">
-<text x="103" y="61" class="combo hold layer-activator"><tspan style="font-size: 64%">Mirrored S…</tspan></text>
-</a></g>
-<g class="combo combopos-14">
+<text x="103" y="50" class="combo tap">#</text>
+</g>
+<g class="combo combopos-13">
 <path d="M51,97 l13,-44" class="combo"/>
 <path d="M51,97 l-13,44" class="combo"/>
 <rect rx="6" ry="6" x="37" y="84" width="28" height="26" class="combo"/>
 <text x="51" y="97" class="combo tap">
-<tspan x="51" dy="-0.6em">&amp;lht_to</tspan><tspan x="51" dy="1.2em">1</tspan>
+<tspan x="51" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="51" dy="1.2em" style="font-size: 88%">…</tspan>
 </text>
-</g>
-<g class="combo combopos-15">
-<rect rx="6" ry="6" x="303" y="80" width="28" height="26" class="combo"/>
-<text x="317" y="93" class="combo tap">
-<tspan x="317" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="317" dy="1.2em" style="font-size: 88%">…</tspan>
-</text>
-</g>
-<g class="combo combopos-16">
+<a href="#Mirrored-Colemak-DH">
+<text x="51" y="108" class="combo hold layer-activator"><tspan style="font-size: 64%">Mirrored C…</tspan></text>
+</a></g>
+<g class="combo combopos-14">
 <rect rx="6" ry="6" x="73" y="132" width="28" height="26" class="combo"/>
 <text x="87" y="145" class="combo tap">
 <tspan x="87" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="87" dy="1.2em" style="font-size: 88%">…</tspan>
+</text>
+</g>
+<g class="combo combopos-15">
+<rect rx="6" ry="6" x="85" y="186" width="28" height="26" class="combo"/>
+<text x="99" y="199" class="combo tap">
+<tspan x="99" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="99" dy="1.2em" style="font-size: 88%">…</tspan>
+</text>
+</g>
+<g class="combo combopos-16">
+<rect rx="6" ry="6" x="303" y="80" width="28" height="26" class="combo"/>
+<text x="317" y="93" class="combo tap">
+<tspan x="317" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="317" dy="1.2em" style="font-size: 88%">…</tspan>
 </text>
 </g>
 <g class="combo combopos-17">
@@ -2098,54 +2110,60 @@ path.combo {
 <text x="317" y="149" class="combo tap">;</text>
 </g>
 <g class="combo combopos-18">
+<rect rx="6" ry="6" x="391" y="267" width="28" height="26" class="combo"/>
+<text x="405" y="280" class="combo tap">
+<tspan x="405" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="405" dy="1.2em" style="font-size: 88%">…</tspan>
+</text>
+</g>
+<g class="combo combopos-19">
 <rect rx="6" ry="6" x="637" y="80" width="28" height="26" class="combo"/>
 <text x="651" y="93" class="combo tap">&lt;</text>
 </g>
-<g class="combo combopos-19">
+<g class="combo combopos-20">
 <rect rx="6" ry="6" x="637" y="136" width="28" height="26" class="combo"/>
 <text x="651" y="149" class="combo tap">&gt;</text>
 </g>
-<g class="combo combopos-20">
+<g class="combo combopos-21">
 <rect rx="6" ry="6" x="693" y="71" width="28" height="26" class="combo"/>
 <text x="707" y="84" class="combo tap">(</text>
 </g>
-<g class="combo combopos-21">
+<g class="combo combopos-22">
 <rect rx="6" ry="6" x="693" y="127" width="28" height="26" class="combo"/>
 <text x="707" y="140" class="combo tap">[</text>
 </g>
-<g class="combo combopos-22">
+<g class="combo combopos-23">
 <rect rx="6" ry="6" x="752" y="44" width="28" height="26" class="combo"/>
 <text x="766" y="57" class="combo tap">)</text>
 </g>
-<g class="combo combopos-23">
+<g class="combo combopos-24">
 <rect rx="6" ry="6" x="750" y="100" width="28" height="26" class="combo"/>
 <text x="764" y="113" class="combo tap">]</text>
 </g>
-<g class="combo combopos-24">
+<g class="combo combopos-25">
 <rect rx="6" ry="6" x="812" y="81" width="28" height="26" class="combo"/>
 <text x="826" y="94" class="combo tap">{</text>
 </g>
-<g class="combo combopos-25">
+<g class="combo combopos-26">
 <rect rx="6" ry="6" x="805" y="136" width="28" height="26" class="combo"/>
 <text x="819" y="149" class="combo tap">}</text>
 </g>
-<g class="combo combopos-26">
+<g class="combo combopos-27">
 <rect rx="6" ry="6" x="866" y="132" width="28" height="26" class="combo"/>
 <text x="880" y="145" class="combo tap">!</text>
 </g>
-<g class="combo combopos-27">
+<g class="combo combopos-28">
 <rect rx="6" ry="6" x="854" y="186" width="28" height="26" class="combo"/>
 <text x="868" y="199" class="combo tap">?</text>
 </g>
-<g class="combo combopos-28">
+<g class="combo combopos-29">
 <rect rx="6" ry="6" x="896" y="125" width="28" height="26" class="combo"/>
 <text x="910" y="138" class="combo tap">Sft+&#x27;</text>
 </g>
-<g class="combo combopos-29">
+<g class="combo combopos-30">
 <rect rx="6" ry="6" x="914" y="174" width="28" height="26" class="combo"/>
 <text x="928" y="187" class="combo tap">;</text>
 </g>
-<g class="combo combopos-30">
+<g class="combo combopos-31">
 <rect rx="6" ry="6" x="884" y="180" width="28" height="26" class="combo"/>
 <text x="898" y="193" class="combo tap">:</text>
 </g>
@@ -2385,12 +2403,6 @@ path.combo {
 <text x="289" y="172" class="combo tap">RET</text>
 </g>
 <g class="combo combopos-10">
-<path d="M214,232 l-90,-4" class="combo"/>
-<path d="M214,232 l90,4" class="combo"/>
-<rect rx="6" ry="6" x="200" y="219" width="28" height="26" class="combo"/>
-<text x="214" y="232" class="combo tap"><tspan style="font-size: 88%">&amp;lgui_mo</tspan></text>
-</g>
-<g class="combo combopos-11">
 <rect rx="6" ry="6" x="25" y="174" width="28" height="26" class="combo"/>
 <text x="39" y="187" class="combo tap">
 <tspan x="39" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="39" dy="1.2em" style="font-size: 88%">…</tspan>
@@ -2398,37 +2410,40 @@ path.combo {
 <a href="#Mirrored-Colemak-DH">
 <text x="39" y="198" class="combo hold layer-activator"><tspan style="font-size: 64%">Mirrored C…</tspan></text>
 </a></g>
-<g class="combo combopos-12">
+<g class="combo combopos-11">
 <rect rx="6" ry="6" x="43" y="125" width="28" height="26" class="combo"/>
 <text x="57" y="138" class="combo tap">LALT</text>
 </g>
-<g class="combo combopos-13">
+<g class="combo combopos-12">
 <rect rx="6" ry="6" x="89" y="37" width="28" height="26" class="combo"/>
-<a href="#Mirrored-Symbols">
-<text x="103" y="50" class="combo tap layer-activator">
-<tspan x="103" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="103" dy="1.2em" style="font-size: 88%">Symbols</tspan>
-</text>
-</a><a href="#Mirrored-Symbols">
-<text x="103" y="61" class="combo hold layer-activator"><tspan style="font-size: 64%">Mirrored S…</tspan></text>
-</a></g>
-<g class="combo combopos-14">
+<text x="103" y="50" class="combo tap">#</text>
+</g>
+<g class="combo combopos-13">
 <path d="M51,97 l13,-44" class="combo"/>
 <path d="M51,97 l-13,44" class="combo"/>
 <rect rx="6" ry="6" x="37" y="84" width="28" height="26" class="combo"/>
 <text x="51" y="97" class="combo tap">
-<tspan x="51" dy="-0.6em">&amp;lht_to</tspan><tspan x="51" dy="1.2em">1</tspan>
+<tspan x="51" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="51" dy="1.2em" style="font-size: 88%">…</tspan>
 </text>
-</g>
-<g class="combo combopos-15">
-<rect rx="6" ry="6" x="303" y="80" width="28" height="26" class="combo"/>
-<text x="317" y="93" class="combo tap">
-<tspan x="317" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="317" dy="1.2em" style="font-size: 88%">…</tspan>
-</text>
-</g>
-<g class="combo combopos-16">
+<a href="#Mirrored-Colemak-DH">
+<text x="51" y="108" class="combo hold layer-activator"><tspan style="font-size: 64%">Mirrored C…</tspan></text>
+</a></g>
+<g class="combo combopos-14">
 <rect rx="6" ry="6" x="73" y="132" width="28" height="26" class="combo"/>
 <text x="87" y="145" class="combo tap">
 <tspan x="87" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="87" dy="1.2em" style="font-size: 88%">…</tspan>
+</text>
+</g>
+<g class="combo combopos-15">
+<rect rx="6" ry="6" x="85" y="186" width="28" height="26" class="combo"/>
+<text x="99" y="199" class="combo tap">
+<tspan x="99" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="99" dy="1.2em" style="font-size: 88%">…</tspan>
+</text>
+</g>
+<g class="combo combopos-16">
+<rect rx="6" ry="6" x="303" y="80" width="28" height="26" class="combo"/>
+<text x="317" y="93" class="combo tap">
+<tspan x="317" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="317" dy="1.2em" style="font-size: 88%">…</tspan>
 </text>
 </g>
 <g class="combo combopos-17">
@@ -2436,54 +2451,60 @@ path.combo {
 <text x="317" y="149" class="combo tap">;</text>
 </g>
 <g class="combo combopos-18">
+<rect rx="6" ry="6" x="391" y="267" width="28" height="26" class="combo"/>
+<text x="405" y="280" class="combo tap">
+<tspan x="405" dy="-0.6em" style="font-size: 88%">Mirrored</tspan><tspan x="405" dy="1.2em" style="font-size: 88%">…</tspan>
+</text>
+</g>
+<g class="combo combopos-19">
 <rect rx="6" ry="6" x="637" y="80" width="28" height="26" class="combo"/>
 <text x="651" y="93" class="combo tap">&lt;</text>
 </g>
-<g class="combo combopos-19">
+<g class="combo combopos-20">
 <rect rx="6" ry="6" x="637" y="136" width="28" height="26" class="combo"/>
 <text x="651" y="149" class="combo tap">&gt;</text>
 </g>
-<g class="combo combopos-20">
+<g class="combo combopos-21">
 <rect rx="6" ry="6" x="693" y="71" width="28" height="26" class="combo"/>
 <text x="707" y="84" class="combo tap">(</text>
 </g>
-<g class="combo combopos-21">
+<g class="combo combopos-22">
 <rect rx="6" ry="6" x="693" y="127" width="28" height="26" class="combo"/>
 <text x="707" y="140" class="combo tap">[</text>
 </g>
-<g class="combo combopos-22">
+<g class="combo combopos-23">
 <rect rx="6" ry="6" x="752" y="44" width="28" height="26" class="combo"/>
 <text x="766" y="57" class="combo tap">)</text>
 </g>
-<g class="combo combopos-23">
+<g class="combo combopos-24">
 <rect rx="6" ry="6" x="750" y="100" width="28" height="26" class="combo"/>
 <text x="764" y="113" class="combo tap">]</text>
 </g>
-<g class="combo combopos-24">
+<g class="combo combopos-25">
 <rect rx="6" ry="6" x="812" y="81" width="28" height="26" class="combo"/>
 <text x="826" y="94" class="combo tap">{</text>
 </g>
-<g class="combo combopos-25">
+<g class="combo combopos-26">
 <rect rx="6" ry="6" x="805" y="136" width="28" height="26" class="combo"/>
 <text x="819" y="149" class="combo tap">}</text>
 </g>
-<g class="combo combopos-26">
+<g class="combo combopos-27">
 <rect rx="6" ry="6" x="866" y="132" width="28" height="26" class="combo"/>
 <text x="880" y="145" class="combo tap">!</text>
 </g>
-<g class="combo combopos-27">
+<g class="combo combopos-28">
 <rect rx="6" ry="6" x="854" y="186" width="28" height="26" class="combo"/>
 <text x="868" y="199" class="combo tap">?</text>
 </g>
-<g class="combo combopos-28">
+<g class="combo combopos-29">
 <rect rx="6" ry="6" x="896" y="125" width="28" height="26" class="combo"/>
 <text x="910" y="138" class="combo tap">Sft+&#x27;</text>
 </g>
-<g class="combo combopos-29">
+<g class="combo combopos-30">
 <rect rx="6" ry="6" x="914" y="174" width="28" height="26" class="combo"/>
 <text x="928" y="187" class="combo tap">;</text>
 </g>
-<g class="combo combopos-30">
+<g class="combo combopos-31">
 <rect rx="6" ry="6" x="884" y="180" width="28" height="26" class="combo"/>
 <text x="898" y="193" class="combo tap">:</text>
 </g>
