@@ -339,6 +339,7 @@ combos {
     COMBO(&mo MIRRORED, 15 26)
     COMBO(&mo MIRRORED, 7 19)
     COMBO(&kp SEMI, 19 30)
+    COMBO(&kp LALT, 36 37)
     COMBO(&mo MIRRORED, 37 38)
 
     // Experimental same finger combos, right hand

@@ -1,0 +1,20 @@
+config ZMK_USB_WAKE_COMBO
+    bool "Only wake suspended USB host on a specific two-key chord"
+    help
+      Suppresses ZMK's automatic USB remote wakeup on normal key presses and
+      only sends a USB remote wakeup request when the configured key positions
+      are pressed simultaneously while the host USB bus is suspended.
+
+if ZMK_USB_WAKE_COMBO
+
+config ZMK_USB_WAKE_KEY_POS_1
+    int "First key position for USB wake chord"
+    default 36
+    range 0 63
+
+config ZMK_USB_WAKE_KEY_POS_2
+    int "Second key position for USB wake chord"
+    default 37
+    range 0 63
+
+endif
